@@ -1,7 +1,5 @@
 # Prazer, eu sou o Marcos!👾
 
----
-
 ## Estudante em Análise e Desenvolvimento de Sistemas
 - Atualmente no 2º Semestre🏗️
 
