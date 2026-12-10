@@ -3,6 +3,8 @@
 ### Estudante em Análise e Desenvolvimento de Sistemas
 - Atualmente no 2º Semestre🏗️
 
+---
+
 ## ✸ Stack:
 
 *Back-end*
