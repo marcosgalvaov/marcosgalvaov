@@ -1,17 +1,17 @@
-# Prazer, eu sou o Marcos!👾
+# ✸ Prazer, eu sou o Marcos! ✸
 
 ### Estudante em Análise e Desenvolvimento de Sistemas
 - Atualmente no 2º Semestre🏗️
 
-### Stack:
+### ✸ Stack:
 
-`Back-end`
+*Back-end*
 <img src="https://skillicons.dev/icons?i=python,flask,mysql" />
 
-### Front-end
+*Front-end*
 <img src="https://skillicons.dev/icons?i=html,css,js" />
 
-### Ferramentas
+*Ferramentas*
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
 <!--
 **marcosgalvaov/marcosgalvaov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
