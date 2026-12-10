@@ -6,7 +6,7 @@
 ### Stack:
 
 <div>
-<li><img src="https://cdn.simpleicons.org/python/2275C0" alt="" width="350"/><span>Python</span></li>
+<img src="https://skillicons.dev/icons?i=python,flask,mysql" />
 <li><img src="img copy/stack/java-svgrepo-com.svg" alt=""><span>Java</span></li>
 <li><img src="https://cdn.simpleicons.org/css/2275C0" alt=""><span>CSS</span></li>
 <li><img src="https://cdn.simpleicons.org/html5/2275C0" alt=""><span>HTML5</span></li>
