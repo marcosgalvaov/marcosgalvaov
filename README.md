@@ -2,6 +2,9 @@
 
 ---
 
+## Estudante em Análise e Desenvolvimento de Sistemas
+- Atualmente no 2º Semestre🏗️
+
 <!--
 **marcosgalvaov/marcosgalvaov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
