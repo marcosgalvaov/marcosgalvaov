@@ -5,20 +5,14 @@
 
 ### Stack:
 
-<div>
+`Back-end`
 <img src="https://skillicons.dev/icons?i=python,flask,mysql" />
-<li><img src="img copy/stack/java-svgrepo-com.svg" alt=""><span>Java</span></li>
-<li><img src="https://cdn.simpleicons.org/css/2275C0" alt=""><span>CSS</span></li>
-<li><img src="https://cdn.simpleicons.org/html5/2275C0" alt=""><span>HTML5</span></li>
-<li><img src="https://cdn.simpleicons.org/javascript/2275C0" alt=""><span>JavaScript</span></li>
-<li><img src="https://cdn.simpleicons.org/flask/2275C0" alt=""><span>Flask</span></li>
-<li><img src="https://cdn.simpleicons.org/mysql/2275C0" alt=""><span>MySQL</span></li>
-<li><img src="https://cdn.simpleicons.org/virtualbox/2275C0" alt=""><span>VirtualBox</span></li>
-<li><img src="https://cdn.simpleicons.org/jira/2275C0" alt=""><span>Jira</span></li>
-<li><img src="https://cdn.simpleicons.org/docker/2275C0" alt=""><span>Docker</span></li>
-<li><img src="https://cdn.simpleicons.org/figma/2275C0" alt=""><span>Figma</span></li>
-<li><img src="https://cdn.simpleicons.org/github/2275C0" alt=""><span>GitHub</span></li>
-</div>
+
+### Front-end
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+
+### Ferramentas
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
 <!--
 **marcosgalvaov/marcosgalvaov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
