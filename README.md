@@ -3,11 +3,11 @@
 ### Estudante em Análise e Desenvolvimento de Sistemas
 - Atualmente no 2º Semestre🏗️
 
-### ✸ Stack:
+## ✸ Stack:
 
 *Back-end*
 -
-<img src="https://skillicons.dev/icons?i=python,flask,mysql" />
+<img src="https://skillicons.dev/icons?i=python,java,flask,mysql" />
 
 *Front-end*
 -
@@ -15,7 +15,7 @@
 
 *Ferramentas*
 -
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma" />
 <!--
 **marcosgalvaov/marcosgalvaov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
